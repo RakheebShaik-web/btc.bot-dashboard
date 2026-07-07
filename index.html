@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rakeebsbot Metrics</title>
+    <style>
+      :root {
+        --bg: #07111f;
+        --panel: #0f1a2d;
+        --text: #eaf1ff;
+        --muted: #9fb0cc;
+        --accent: #7cf7c2;
+        --accent2: #7da9ff;
+        --border: rgba(255,255,255,.08);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+        color: var(--text);
+        min-height: 100vh;
+        background:
+          radial-gradient(circle at top left, rgba(125,169,255,.18), transparent 35%),
+          radial-gradient(circle at top right, rgba(124,247,194,.12), transparent 28%),
+          linear-gradient(180deg, #050b15, var(--bg));
+      }
+      .wrap { max-width: 1100px; margin: 0 auto; padding: 40px 20px 56px; }
+      .hero { display: flex; justify-content: space-between; gap: 16px; align-items: end; margin-bottom: 24px; }
+      .eyebrow { text-transform: uppercase; letter-spacing: .18em; color: var(--accent); font-size: 12px; margin: 0 0 8px; }
+      h1 { font-size: clamp(36px, 5vw, 62px); line-height: 1.02; margin: 0; }
+      .lede { max-width: 620px; color: var(--muted); font-size: 18px; line-height: 1.6; }
+      .pill { background: rgba(124,247,194,.12); border: 1px solid rgba(124,247,194,.25); padding: 10px 14px; border-radius: 999px; color: var(--accent); }
+      .grid { display: grid; gap: 16px; }
+      .stats { grid-template-columns: repeat(4, minmax(0,1fr)); margin: 28px 0; }
+      .card, .panel {
+        background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+        border: 1px solid var(--border);
+        border-radius: 22px;
+        box-shadow: 0 24px 80px rgba(0,0,0,.26);
+        backdrop-filter: blur(16px);
+      }
+      .card { padding: 20px; }
+      .label { font-size: 12px; text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+      .value { font-size: 34px; font-weight: 700; margin-top: 10px; }
+      .hint { color: var(--muted); margin-top: 8px; }
+      .panel { padding: 20px; }
+      .panelHead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+      .panelHead h2 { margin: 0; font-size: 20px; }
+      .panelHead span { color: var(--muted); font-size: 14px; }
+      .statusGrid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+      .statusGrid div { background: rgba(255,255,255,.04); border: 1px solid var(--border); border-radius: 16px; padding: 14px; }
+      .statusGrid strong { display: block; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+      .footer { margin-top: 18px; color: var(--muted); font-size: 13px; }
+      @media (max-width: 900px) {
+        .hero { flex-direction: column; align-items: start; }
+        .stats { grid-template-columns: repeat(2,minmax(0,1fr)); }
+        .statusGrid { grid-template-columns: 1fr; }
+      }
+      @media (max-width: 560px) {
+        .stats { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Rakeebsbot</p>
+          <h1>BTC metrics dashboard</h1>
+          <p class="lede">Static Vercel-ready dashboard shell matching the Alpaca-style repo layout.</p>
+        </div>
+        <div class="pill">Idle</div>
+      </section>
+
+      <section class="grid stats">
+        <div class="card"><div class="label">Balance</div><div class="value">$1,000.00</div><div class="hint">Current equity estimate</div></div>
+        <div class="card"><div class="label">P&amp;L</div><div class="value">$0.00</div><div class="hint">Realized performance</div></div>
+        <div class="card"><div class="label">Win rate</div><div class="value">0.0%</div><div class="hint">Closed-trade hit rate</div></div>
+        <div class="card"><div class="label">Trades</div><div class="value">0</div><div class="hint">Total closed trades</div></div>
+      </section>
+
+      <section class="panel">
+        <div class="panelHead">
+          <h2>Bot status</h2>
+          <span>Metrics-only layout</span>
+        </div>
+        <div class="statusGrid">
+          <div><strong>Last tick</strong><span>n/a</span></div>
+          <div><strong>Mode</strong><span>paper</span></div>
+        </div>
+        <div class="footer">To connect live data, point this page at your bot status JSON or swap in an API route.</div>
+      </section>
+    </main>
+  </body>
+</html>
