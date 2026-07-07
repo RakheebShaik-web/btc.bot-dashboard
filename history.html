@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Metrics History</title>
+    <style>
+      :root {
+        --bg: #07111f;
+        --text: #eaf1ff;
+        --muted: #9fb0cc;
+        --border: rgba(255,255,255,.08);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+        color: var(--text);
+        min-height: 100vh;
+        background: linear-gradient(180deg, #050b15, var(--bg));
+      }
+      .wrap { max-width: 960px; margin: 0 auto; padding: 40px 20px; }
+      .panel {
+        background: rgba(255,255,255,.04);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 24px;
+      }
+      h1 { margin: 0 0 8px; }
+      p { color: var(--muted); }
+      pre {
+        white-space: pre-wrap;
+        background: rgba(255,255,255,.03);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 16px;
+        overflow: auto;
+      }
+      a { color: #7cf7c2; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="panel">
+        <h1>Metrics history</h1>
+        <p>Static placeholder for dated end-of-day snapshots.</p>
+        <pre>[
+  "metrics_history/eod_metrics_2026-07-01.json"
+]</pre>
+        <p><a href="./index.html">Back to dashboard</a></p>
+      </div>
+    </main>
+  </body>
+</html>
